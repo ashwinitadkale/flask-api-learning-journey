@@ -1,0 +1,12 @@
+# Ignore virtual environments
+venv/
+__pycache__/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code settings
+.vscode/
+
